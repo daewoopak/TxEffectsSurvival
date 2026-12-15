@@ -15,7 +15,7 @@ fn_logrank <- function(y, d, z) {
   pvalr <- 2 * pnorm(abs(lr), lower.tail = FALSE)
 
   results <- list()
-  results$stat_lr <- lr
+  results$stat_lr <- lr^2
   results$pval_lr <- pvalr
 
   results

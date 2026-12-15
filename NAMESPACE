@@ -1,4 +1,4 @@
 exportPattern("^[[:alpha:]]+")
-S3method(wr.test, default)
-S3method(print, wr.test)
-importFrom("stats", "rnorm", "qnorm", "pchisq")
+S3method(tnt.analysis, default)
+S3method(print, tnt.analysis)
+importFrom("stats", "rnorm", "pnorm", "qnorm", "pchisq")
